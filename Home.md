@@ -1,15 +1,15 @@
 # Wish list
 
-## Search functions to add
+## Search functions to handle...
 
-- n-grams of...
-    * tones
-    * onsets
-    * nuclei
-    * codas
-    * sounds (excluding tones, but ignoring the onset/nucleus/coda distinction)
-    * characters
-- speaker info (gender etc.)
+- speaker info (gender etc.), if available
+- part-of-speech tags
+- morpheme glosses, if available
+
+## Annotation tools
+
+- automatic conversion between Jyutping and Chinese characters (issues of homophony and homography)
+- part-of-speech tagging
 
 ## Visualization
 
