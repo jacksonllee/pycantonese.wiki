@@ -3,7 +3,7 @@
 ## Search functions to handle...
 
 - speaker info (gender etc.), if available
-- part-of-speech tags
+- part-of-speech tags, if available
 - morpheme glosses, if available
 
 ## Annotation tools
